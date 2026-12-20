@@ -59,3 +59,10 @@ Zaryn Data Engineering | Manufacturing & Wholesale Distribution
 Email: [admin@zaryndata.onmicrosoft.com](mailto:admin@zaryndata.onmicrosoft.com)
 
 Do not send credentials or confidential datasets in an initial inquiry.
+
+
+## Related Zaryn AI Automation Work
+
+This project is part of **Zaryn Data & AI Automation Solutions**, bringing together data engineering, business intelligence, and practical AI-enabled workflow automation.
+
+[Explore the AI-powered invoice and purchase-order processing showcase](https://github.com/Franka001/Franka001/tree/main/ai-automation).
